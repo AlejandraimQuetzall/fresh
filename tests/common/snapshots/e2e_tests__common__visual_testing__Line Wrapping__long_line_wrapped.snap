@@ -3,10 +3,10 @@ source: tests/common/visual_testing.rs
 expression: "&screen_text"
 ---
  [No Name]*                                                 
-    1 │ This is a very long line of text that will         █
-        definitely exceed the terminal widt                █
-        h and should wrap to multiple lines                █
-         when line wrapping is enabled.                    █
+    1 │ This is a very long line of text that will definit █
+        ely exceed the terminal width and should w         █
+        rap to multiple lines when line wrapping i         █
+        s enabled.                                         █
                                                            █
                                                            █
                                                            █
